@@ -68,6 +68,8 @@ class SecurityEngineer:
 
 ## Featured Projects
 
+### Security Platforms
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -75,15 +77,9 @@ class SecurityEngineer:
 ### [CyberNest](https://github.com/abhiiibabariya-dev/CyberNest)
 <img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/CyberNest?style=flat-square&color=3776AB" />
 
-Unified **SIEM + SOAR** security operations platform.
-- Multi-source log ingestion (syslog, CEF, API, files)
-- Real-time detection engine with YAML-based rules
-- Automated response playbooks (7 action types)
-- Case management & incident lifecycle tracking
-- Live dashboards with threat intel heatmaps
-- MITRE ATT&CK technique mapping
+Unified **SIEM + SOAR** platform. Log ingestion, YAML detection engine, automated response playbooks, case management, MITRE ATT&CK mapping, and live dashboards.
 
-`Python` `FastAPI` `Celery` `Redis` `Docker` `WebSocket` `PostgreSQL`
+`Python` `FastAPI` `Celery` `Redis` `Docker` `WebSocket`
 
 </td>
 <td width="50%" valign="top">
@@ -91,25 +87,71 @@ Unified **SIEM + SOAR** security operations platform.
 ### [BlueShell](https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam)
 <img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/threat-intelligence-blueteam?style=flat-square&color=F7DF1E" />
 
-Comprehensive blue team toolkit & threat intel platform.
-- **500+ detection rules** mapped to MITRE ATT&CK
-- Coverage: 14 SIEMs, 4 EDRs, 3 XDRs, 7 SOAR platforms
-- IR playbooks, SOC runbooks, threat hunting guides
-- Zero-to-hero training content for each platform
-- Automated threat intel from 8 OSINT feeds
-- Hacker-themed interface with live terminal
+Blue team toolkit with **500+ detection rules** across 14 SIEMs, 4 EDRs, 3 XDRs, 7 SOAR platforms. IR playbooks, SOC runbooks, threat hunting guides, OSINT feeds.
 
-`JavaScript` `Python` `SPL` `KQL` `YARA-L` `EQL` `AQL`
+`JavaScript` `Python` `SPL` `KQL` `YARA-L` `EQL`
+
+</td>
+</tr>
+</table>
+
+### Detection & Analysis Tools
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Sigma Rule Converter](https://github.com/abhiiibabariya-dev/sigma-rule-converter)
+<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/sigma-rule-converter?style=flat-square&color=3776AB" />
+
+Convert **Sigma detection rules** to 5 SIEM query languages. Write once, deploy to Splunk SPL, Sentinel KQL, Elastic EQL, QRadar AQL, and Chronicle YARA-L.
+
+`Python` `Sigma` `SPL` `KQL` `EQL` `YARA-L`
+
+</td>
+<td width="50%" valign="top">
+
+### [IOC Scanner](https://github.com/abhiiibabariya-dev/ioc-scanner)
+<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/ioc-scanner?style=flat-square&color=3776AB" />
+
+Extract & scan **indicators of compromise** against VirusTotal, AbuseIPDB, and OTX AlienVault. Auto-detects IPs, domains, hashes, URLs, CVEs from any text.
+
+`Python` `VirusTotal` `AbuseIPDB` `OTX`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [CrowdStrike Falcon POC](https://github.com/abhiiibabariya-dev/crowdstrike-poc)
-<img src="https://img.shields.io/badge/Status-Complete-0078D4?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/crowdstrike-poc?style=flat-square&color=E34F26" />
+### [Phishing Analyzer](https://github.com/abhiiibabariya-dev/phishing-analyzer)
+<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/phishing-analyzer?style=flat-square&color=3776AB" />
 
-Enterprise client **presentation toolkit** for CrowdStrike Falcon EDR -- interactive demos showcasing endpoint detection and response capabilities for stakeholder buy-in.
+Automated **phishing email analysis**. Parses .eml files, checks 15+ indicators (SPF/DKIM/DMARC, brand impersonation, hidden text, suspicious URLs), extracts IOCs, generates IR reports.
+
+`Python` `Email Security` `Incident Response`
+
+</td>
+<td width="50%" valign="top">
+
+### [SOC Automation Toolkit](https://github.com/abhiiibabariya-dev/soc-automation-toolkit)
+<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/soc-automation-toolkit?style=flat-square&color=3776AB" />
+
+**4-in-1 SOC toolkit**: Universal log parser, alert triage engine (dedup + MITRE escalation), file hash checker, and network connection analyzer. Zero dependencies.
+
+`Python` `Log Analysis` `Alert Triage`
+
+</td>
+</tr>
+</table>
+
+### Other Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CrowdStrike Falcon POC](https://github.com/abhiiibabariya-dev/crowdstrike-poc)
+Enterprise client presentation toolkit for CrowdStrike Falcon EDR demos.
 
 `HTML` `CSS` `JavaScript`
 
@@ -117,33 +159,9 @@ Enterprise client **presentation toolkit** for CrowdStrike Falcon EDR -- interac
 <td width="50%" valign="top">
 
 ### [CyberJobs Dashboard](https://github.com/abhiiibabariya-dev/cyberjobs-dashboard)
-<img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/cyberjobs-dashboard?style=flat-square&color=3776AB" />
+Live SOC Analyst job hunting dashboard with multi-board scanning.
 
-Live job hunter dashboard for **SOC Analyst** positions. Real-time scanning from multiple job boards, one-click applications, tracking, and notifications.
-
-`Python` `Flask` `BeautifulSoup` `Selenium` `Docker`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [SOC Job Hunter](https://github.com/abhiiibabariya-dev/soc-job-hunter)
-<img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/soc-job-hunter?style=flat-square&color=3776AB" />
-
-Automated job search & application bot. Monitors LinkedIn, Indeed, Naukri & Glassdoor with auto-apply, email outreach, and desktop notifications.
-
-`Python` `Selenium` `BeautifulSoup` `SMTP`
-
-</td>
-<td width="50%" valign="top">
-
-### [GuardianView](https://github.com/abhiiibabariya-dev/parental-monitor-v2)
-<img src="https://img.shields.io/badge/Status-Complete-0078D4?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/parental-monitor-v2?style=flat-square&color=339933" />
-
-Parental monitoring application with Android app, real-time sync services, web dashboard, and notification tracking.
-
-`Kotlin` `Node.js` `Express` `JavaScript`
+`Python` `Flask` `Docker`
 
 </td>
 </tr>
