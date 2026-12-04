@@ -1,64 +1,73 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&lines=Security+Operations+Engineer;SIEM+%7C+SOAR+%7C+EDR+%7C+Threat+Intel;Building+Tools+for+Blue+Teams;Automating+the+SOC" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/abhiiibabariya-dev"><img src="https://img.shields.io/badge/Focus-Blue%20Team%20%26%20SOC-00FF41?style=for-the-badge&logo=hackthebox&logoColor=white" /></a>
-  <a href="https://github.com/abhiiibabariya-dev?tab=repositories"><img src="https://img.shields.io/badge/Projects-Security%20Platforms-0078D4?style=for-the-badge&logo=microsoftdefender&logoColor=white" /></a>
-  <a href="https://github.com/abhiiibabariya-dev"><img src="https://img.shields.io/badge/Open%20To-Work-FF6600?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# 🦇 ABHI BABARIYA
+
+### `SECURITY OPERATIONS ENGINEER` · `BLUE TEAM BUILDER` · `GOTHAM WATCH`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1200&color=F5C542&center=true&vCenter=true&width=760&lines=The+night+is+quiet.+The+logs+are+not.;Detect.+Respond.+Automate.;Building+the+bat-signal+for+modern+SOC+teams." alt="Typing introduction" />
+
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-SOC%20AUTOMATION-F5C542?style=for-the-badge&labelColor=0B0D10&logo=hackthebox&logoColor=F5C542" />
+  <img src="https://img.shields.io/badge/MISSION-DEFEND%20THE%20SIGNAL-9B59B6?style=for-the-badge&labelColor=0B0D10" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-2ECC71?style=for-the-badge&labelColor=0B0D10" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/abhiiibabariya-dev?style=social" />
-  <img src="https://img.shields.io/github/stars/abhiiibabariya-dev?style=social&affiliations=OWNER" />
-  <img src="https://komarev.com/ghpvc/?username=abhiiibabariya-dev&color=00FF41&style=flat-square&label=Profile+Views" />
-</p>
+</div>
 
 ---
 
-## About Me
+## The Batcave Console
 
-I'm a **Security Operations Engineer** who builds tools that SOC teams actually want to use. I focus on bridging the gap between detection engineering, incident response automation, and threat intelligence -- turning manual runbooks into working code.
-
-```python
-class SecurityEngineer:
-    def __init__(self):
-        self.name = "Abhi Babariya"
-        self.role = "Security Operations Engineer"
-        self.focus = ["SIEM", "SOAR", "EDR", "Threat Intelligence"]
-        self.languages = ["Python", "JavaScript", "KQL", "SPL", "EQL", "YARA-L"]
-        self.motto = "Automate the boring. Investigate the interesting."
-
-    def current_work(self):
-        return {
-            "building": "CyberNest - Unified SIEM + SOAR Platform",
-            "maintaining": "BlueShell - 500+ Detection Rules for 14 SIEMs",
-            "learning": "Cloud Security (AWS/Azure) & Malware Analysis",
-            "looking_for": "Security Operations / SOC Engineer roles"
-        }
+```text
+╭──────────────────────────────────────────────────────────────╮
+│  IDENTITY     Abhi Babariya                                  │
+│  ROLE         Security Operations Engineer                   │
+│  WATCH        SIEM · SOAR · EDR · Threat Intelligence        │
+│  PRINCIPLE    Automate the boring. Investigate the strange.  │
+╰──────────────────────────────────────────────────────────────╯
 ```
 
+I build defensive security tools that turn noisy telemetry into useful decisions. My work sits where detection engineering, incident response, threat intelligence, and practical automation meet.
+
+- **Building:** CyberNest — a unified SIEM + SOAR platform
+- **Maintaining:** BlueShell — detection rules and SOC knowledge for blue teams
+- **Learning:** Cloud security, malware analysis, and reverse engineering
+- **Looking for:** Security Operations / SOC Engineer opportunities
+
+---
+
+## Mission Board
+
 <table>
 <tr>
-<td>
+<td width="50%" valign="top">
 
-**What I Do**
-- Build **SIEM + SOAR platforms** from scratch
-- Write **detection rules** in SPL, KQL, EQL, YARA-L
-- Automate **incident response** playbooks
-- Create **threat intelligence** pipelines
-- Map everything to **MITRE ATT&CK**
+### `01` · Detect the Signal
+
+Detection rules, IOC enrichment, log parsing, alert triage, MITRE ATT&CK mapping, and threat-hunting workflows.
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-**Platforms I Work With**
-- CrowdStrike Falcon (EDR)
-- Splunk / Splunk SOAR
-- Microsoft Sentinel / Defender XDR
-- IBM QRadar
-- Elastic SIEM / Chronicle SIEM
-- Cortex XSOAR / TheHive
+### `02` · Move in the Shadows
+
+Incident response automation, playbooks, integrations, dashboards, and tools that reduce analyst toil.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `03` · Protect the City
+
+Security platforms and repeatable runbooks designed for teams that need clarity during a live incident.
+
+</td>
+<td width="50%" valign="top">
+
+### `04` · Leave a Better Signal
+
+Open-source utilities, practical documentation, and engineering that makes defenders faster.
 
 </td>
 </tr>
@@ -66,206 +75,63 @@ class SecurityEngineer:
 
 ---
 
-## Featured Projects
+## Featured Operations
 
-### Security Platforms
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [CyberNest](https://github.com/abhiiibabariya-dev/CyberNest)
-<img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/CyberNest?style=flat-square&color=3776AB" />
-
-Unified **SIEM + SOAR** platform. Log ingestion, YAML detection engine, automated response playbooks, case management, MITRE ATT&CK mapping, and live dashboards.
-
-`Python` `FastAPI` `Celery` `Redis` `Docker` `WebSocket`
-
-</td>
-<td width="50%" valign="top">
-
-### [BlueShell](https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam)
-<img src="https://img.shields.io/badge/Status-Active-00FF41?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/threat-intelligence-blueteam?style=flat-square&color=F7DF1E" />
-
-Blue team toolkit with **500+ detection rules** across 14 SIEMs, 4 EDRs, 3 XDRs, 7 SOAR platforms. IR playbooks, SOC runbooks, threat hunting guides, OSINT feeds.
-
-`JavaScript` `Python` `SPL` `KQL` `YARA-L` `EQL`
-
-</td>
-</tr>
-</table>
-
-### Detection & Analysis Tools
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Sigma Rule Converter](https://github.com/abhiiibabariya-dev/sigma-rule-converter)
-<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/sigma-rule-converter?style=flat-square&color=3776AB" />
-
-Convert **Sigma detection rules** to 5 SIEM query languages. Write once, deploy to Splunk SPL, Sentinel KQL, Elastic EQL, QRadar AQL, and Chronicle YARA-L.
-
-`Python` `Sigma` `SPL` `KQL` `EQL` `YARA-L`
-
-</td>
-<td width="50%" valign="top">
-
-### [IOC Scanner](https://github.com/abhiiibabariya-dev/ioc-scanner)
-<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/ioc-scanner?style=flat-square&color=3776AB" />
-
-Extract & scan **indicators of compromise** against VirusTotal, AbuseIPDB, and OTX AlienVault. Auto-detects IPs, domains, hashes, URLs, CVEs from any text.
-
-`Python` `VirusTotal` `AbuseIPDB` `OTX`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Phishing Analyzer](https://github.com/abhiiibabariya-dev/phishing-analyzer)
-<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/phishing-analyzer?style=flat-square&color=3776AB" />
-
-Automated **phishing email analysis**. Parses .eml files, checks 15+ indicators (SPF/DKIM/DMARC, brand impersonation, hidden text, suspicious URLs), extracts IOCs, generates IR reports.
-
-`Python` `Email Security` `Incident Response`
-
-</td>
-<td width="50%" valign="top">
-
-### [SOC Automation Toolkit](https://github.com/abhiiibabariya-dev/soc-automation-toolkit)
-<img src="https://img.shields.io/badge/NEW-FF6600?style=flat-square" /> <img src="https://img.shields.io/github/languages/top/abhiiibabariya-dev/soc-automation-toolkit?style=flat-square&color=3776AB" />
-
-**4-in-1 SOC toolkit**: Universal log parser, alert triage engine (dedup + MITRE escalation), file hash checker, and network connection analyzer. Zero dependencies.
-
-`Python` `Log Analysis` `Alert Triage`
-
-</td>
-</tr>
-</table>
-
-### Other Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [CrowdStrike Falcon POC](https://github.com/abhiiibabariya-dev/crowdstrike-poc)
-Enterprise client presentation toolkit for CrowdStrike Falcon EDR demos.
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### [CyberJobs Dashboard](https://github.com/abhiiibabariya-dev/cyberjobs-dashboard)
-Live SOC Analyst job hunting dashboard with multi-board scanning.
-
-`Python` `Flask` `Docker`
-
-</td>
-</tr>
-</table>
+| Project | What it does | Stack |
+|---|---|---|
+| [**CyberNest**](https://github.com/abhiiibabariya-dev/CyberNest) | Unified SIEM + SOAR platform with ingestion, detections, playbooks, cases, and ATT&CK mapping | `Python` `FastAPI` `Celery` `Redis` `Docker` |
+| [**BlueShell**](https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam) | Blue-team library with detection rules, IR playbooks, SOC runbooks, and threat-intelligence resources | `Python` `JavaScript` `SPL` `KQL` `YARA-L` |
+| [**Sigma Rule Converter**](https://github.com/abhiiibabariya-dev/sigma-rule-converter) | Convert Sigma rules into multiple SIEM query languages | `Python` `Sigma` `SPL` `KQL` `EQL` |
+| [**IOC Scanner**](https://github.com/abhiiibabariya-dev/ioc-scanner) | Extract and scan IPs, domains, hashes, URLs, and CVEs | `Python` `VirusTotal` `AbuseIPDB` `OTX` |
 
 ---
 
-## Tech Stack
+## Utility Belt
+
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-0B0D10?style=for-the-badge&logo=python&logoColor=F5C542)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B0D10?style=for-the-badge&logo=javascript&logoColor=F5C542)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B0D10?style=for-the-badge&logo=fastapi&logoColor=2ECC71)
+![Docker](https://img.shields.io/badge/Docker-0B0D10?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-0B0D10?style=for-the-badge&logo=linux&logoColor=F5C542)
+![Splunk](https://img.shields.io/badge/Splunk-0B0D10?style=for-the-badge&logo=splunk&logoColor=F5C542)
+![Microsoft](https://img.shields.io/badge/Sentinel-0B0D10?style=for-the-badge&logo=microsoftazure&logoColor=0078D4)
+![Elastic](https://img.shields.io/badge/Elastic-0B0D10?style=for-the-badge&logo=elastic&logoColor=00BFB3)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-0B0D10?style=for-the-badge&logoColor=F5C542)
+
+</p>
 
 <details>
-<summary><b>Security Platforms & Tools</b></summary>
+<summary><b>Detection languages and platforms</b></summary>
 <br>
 
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Defender XDR](https://img.shields.io/badge/Defender%20XDR-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
-![QRadar](https://img.shields.io/badge/IBM%20QRadar-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![Elastic SIEM](https://img.shields.io/badge/Elastic%20SIEM-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![Chronicle](https://img.shields.io/badge/Google%20Chronicle-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Cortex XSOAR](https://img.shields.io/badge/Cortex%20XSOAR-F04E23?style=for-the-badge&logo=paloaltonetworks&logoColor=white)
-![TheHive](https://img.shields.io/badge/TheHive-FFB300?style=for-the-badge&logo=apache&logoColor=black)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-E4002B?style=for-the-badge&logo=mitre&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Languages & Frameworks</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Detection & Query Languages</b></summary>
-<br>
-
-![SPL](https://img.shields.io/badge/SPL_(Splunk)-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL_(Sentinel/Defender)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![EQL](https://img.shields.io/badge/EQL_(Elastic)-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![YARA-L](https://img.shields.io/badge/YARA--L_(Chronicle)-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![AQL](https://img.shields.io/badge/AQL_(QRadar)-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML_(Sigma/Detection)-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Infrastructure & DevOps</b></summary>
-<br>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+`SPL` · `KQL` · `EQL` · `YARA-L` · `AQL` · `Sigma` · `SQL` · `CrowdStrike Falcon` · `Microsoft Defender` · `QRadar` · `Cortex XSOAR` · `TheHive`
 
 </details>
 
 ---
 
-## GitHub Analytics
+## Activity from the Watchtower
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhiiibabariya-dev&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&count_private=true&include_all_commits=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhiiibabariya-dev&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abhiiibabariya-dev&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=F5C542&icon_color=9B59B6&text_color=E8E8E8&count_private=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhiiibabariya-dev&hide_border=true&background=0B0D10&ring=F5C542&fire=9B59B6&currStreakLabel=F5C542&sideLabels=E8E8E8&currStreakNum=E8E8E8&sideNums=E8E8E8&dates=8B949E" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhiiibabariya-dev&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF&langs_count=10" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhiiibabariya-dev&theme=github-compact&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhiiibabariya-dev&bg_color=0B0D10&color=F5C542&line=9B59B6&point=FFFFFF&area=true&hide_border=true" width="96%" />
 </p>
 
 ---
 
-## Currently
+<div align="center">
 
-- Building **CyberNest** -- a production-grade SIEM + SOAR platform
-- Expanding **BlueShell** detection rules library to 1000+
-- Learning **Cloud Security** (AWS Security Hub, Azure Defender)
-- Exploring **Malware Analysis** and reverse engineering
-- Actively looking for **Security Operations / SOC Engineer** roles
+### `WHEN THE CITY CALLS, I FOLLOW THE SIGNAL.`
 
----
+<a href="mailto:abhiiibabariya.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B0D10?style=for-the-badge&logo=gmail&logoColor=F5C542" /></a>
+<a href="https://github.com/abhiiibabariya-dev?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0B0D10?style=for-the-badge&logo=github&logoColor=F5C542" /></a>
 
-<p align="center">
-  <i>"Defenders think in lists. Attackers think in graphs. I build the tools that connect the dots."</i>
-</p>
+<img src="https://komarev.com/ghpvc/?username=abhiiibabariya-dev&color=F5C542&style=flat-square&label=VISITORS" alt="Profile visitors" />
 
-<p align="center">
-  <a href="mailto:abhiiibabariya.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/abhiiibabariya-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+</div>
