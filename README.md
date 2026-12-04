@@ -2,52 +2,23 @@
 
 <br>
 
-<div align="center">
-
-<a href="https://github.com/abhiiibabariya-dev?tab=repositories">SYSTEMS</a>　·　<a href="mailto:abhiiibabariya.dev@gmail.com">CONTACT</a>　·　<a href="https://github.com/abhiiibabariya-dev">GITHUB</a>
-
-</div>
+<div align="center"><a href="https://github.com/abhiiibabariya-dev?tab=repositories">SYSTEMS</a>　·　<a href="mailto:abhiiibabariya.dev@gmail.com">CONTACT</a>　·　<a href="https://github.com/abhiiibabariya-dev">GITHUB</a></div>
 
 <br>
 
-<table><tr><td width="56%" valign="top">
-
-## PROFILE
-
-I engineer defensive security systems for the moments that matter: when the signal is unclear, the alert is urgent, and the team needs useful context quickly.
-
-My work combines **security operations**, **detection engineering**, **threat intelligence**, and **automation** into tools that are practical to run and easier to trust.
-
-</td><td width="44%" valign="top">
-
-## SPECIALISM
-
-`SIEM` · `SOAR` · `EDR`  
-`Detection Engineering`  
-`Incident Response`  
-`Threat Intelligence`  
-`Python` · `FastAPI` · `Docker`  
-`SPL` · `KQL` · `EQL` · `YARA-L`
-
-</td></tr></table>
+<div align="center"><img src="./assets/current-missions.svg" width="100%" alt="Current engineering missions" /></div>
 
 <br>
 
-<div align="center"><img src="./assets/current-missions.svg" width="100%" alt="Current engineering missions for CyberNest, BlueShell, and security research" /></div>
+<div align="center"><img src="./assets/approach.svg" width="100%" alt="Security engineering operating loop" /></div>
 
 <br>
 
 <div align="center">
-
-## SELECTED SYSTEMS
-
+<img src="./assets/projects/cybernest.svg" width="49%" alt="CyberNest case study" /><img src="./assets/projects/blueshell.svg" width="49%" alt="BlueShell case study" />
+<img src="./assets/projects/sigma-converter.svg" width="49%" alt="Sigma Converter case study" /><img src="./assets/projects/ioc-scanner.svg" width="49%" alt="IOC Scanner case study" />
+<img src="./assets/projects/phishing-analyzer.svg" width="49%" alt="Phishing Analyzer case study" /><img src="./assets/projects/soc-toolkit.svg" width="49%" alt="SOC Toolkit case study" />
 </div>
-
-<table>
-<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/projects/cybernest.svg" width="100%" alt="CyberNest SIEM and SOAR case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/projects/blueshell.svg" width="100%" alt="BlueShell blue-team case study" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/sigma-rule-converter"><img src="./assets/projects/sigma-converter.svg" width="100%" alt="Sigma Rule Converter case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/ioc-scanner"><img src="./assets/projects/ioc-scanner.svg" width="100%" alt="IOC Scanner case study" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/projects/phishing-analyzer.svg" width="100%" alt="Phishing Analyzer case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/projects/soc-toolkit.svg" width="100%" alt="SOC Automation Toolkit case study" /></a></td></tr>
-</table>
 
 <br>
 
@@ -55,13 +26,4 @@ My work combines **security operations**, **detection engineering**, **threat in
 
 <br>
 
-
-<br>
-
-<div align="center">
-
-### BUILDING SYSTEMS FOR THE SIGNAL BENEATH THE NOISE.
-
-<a href="mailto:abhiiibabariya.dev@gmail.com">START A CONVERSATION</a>　·　<a href="https://github.com/abhiiibabariya-dev?tab=repositories">EXPLORE THE ARCHIVE</a>
-
-</div>
+<div align="center"><img src="./assets/contact-panel.svg" width="100%" alt="Contact Abhishek Babariya" /></div>
