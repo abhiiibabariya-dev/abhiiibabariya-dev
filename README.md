@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦇 ABHI BABARIYA
+# 🦇 ABHISHEK BABARIYA
 
 ### `SECURITY OPERATIONS ENGINEER` · `BLUE TEAM BUILDER` · `GOTHAM WATCH`
 
@@ -20,7 +20,7 @@
 
 ```text
 ╭──────────────────────────────────────────────────────────────╮
-│  IDENTITY     Abhi Babariya                                  │
+│  IDENTITY     Abhishek Babariya                                  │
 │  ROLE         Security Operations Engineer                   │
 │  WATCH        SIEM · SOAR · EDR · Threat Intelligence        │
 │  PRINCIPLE    Automate the boring. Investigate the strange.  │
