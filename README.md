@@ -56,7 +56,7 @@ My focus is the engineering behind that loop—detection content, response workf
 
 <br>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=abhiiibabariya-dev&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=F5C542&icon_color=9B59B6&text_color=E8E8E8&count_private=true" width="48%" /><img src="https://github-readme-streak-stats.herokuapp.com/?user=abhiiibabariya-dev&hide_border=true&background=0B0D10&ring=F5C542&fire=9B59B6&currStreakLabel=F5C542&sideLabels=E8E8E8&currStreakNum=E8E8E8&dates=8B9498" width="48%" /></div>
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=abhiiibabariya-dev&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=F5C542&icon_color=9B59B6&text_color=E8E8E8&count_private=true" width="70%" alt="GitHub statistics" /></div>
 
 <br>
 
