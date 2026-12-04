@@ -55,7 +55,6 @@ My work combines **security operations**, **detection engineering**, **threat in
 
 <br>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=abhiiibabariya-dev&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=F5C542&icon_color=9B59B6&text_color=E8E8E8&count_private=true" width="70%" alt="GitHub statistics" /></div>
 
 <br>
 
