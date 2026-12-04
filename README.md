@@ -1,20 +1,39 @@
-<div align="center"><img src="./assets/gotham-watchtower.svg" width="100%" alt="Abhishek Babariya Gotham security operations command center" /></div>
+<div align="center"><img src="./assets/gotham-watchtower.svg" width="100%" alt="Abhishek Babariya premium security operations portfolio hero" /></div>
 
 <br>
 
 <div align="center">
 
-# ABHISHEK BABARIYA
-
-### SECURITY OPERATIONS ENGINEER · BLUE TEAM BUILDER · AUTOMATION-DRIVEN DEFENDER
-
-I design practical systems that help security teams detect faster, investigate clearly, and respond with confidence.
+<a href="https://github.com/abhiiibabariya-dev?tab=repositories">SYSTEMS</a>　·　<a href="mailto:abhiiibabariya.dev@gmail.com">CONTACT</a>　·　<a href="https://github.com/abhiiibabariya-dev">GITHUB</a>
 
 </div>
 
 <br>
 
-<div align="center"><img src="./assets/current-missions.svg" width="100%" alt="Current workboard showing CyberNest, BlueShell, and cloud security research tracks" /></div>
+<table><tr><td width="56%" valign="top">
+
+## PROFILE
+
+I engineer defensive security systems for the moments that matter: when the signal is unclear, the alert is urgent, and the team needs useful context quickly.
+
+My work combines **security operations**, **detection engineering**, **threat intelligence**, and **automation** into tools that are practical to run and easier to trust.
+
+</td><td width="44%" valign="top">
+
+## SPECIALISM
+
+`SIEM` · `SOAR` · `EDR`  
+`Detection Engineering`  
+`Incident Response`  
+`Threat Intelligence`  
+`Python` · `FastAPI` · `Docker`  
+`SPL` · `KQL` · `EQL` · `YARA-L`
+
+</td></tr></table>
+
+<br>
+
+<div align="center"><img src="./assets/current-missions.svg" width="100%" alt="Current engineering missions for CyberNest, BlueShell, and security research" /></div>
 
 <br>
 
@@ -22,37 +41,17 @@ I design practical systems that help security teams detect faster, investigate c
 
 ## SELECTED SYSTEMS
 
-<p><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/projects/cybernest.svg" width="49%" alt="CyberNest project card" /></a><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/projects/blueshell.svg" width="49%" alt="BlueShell project card" /></a></p>
-<p><a href="https://github.com/abhiiibabariya-dev/sigma-rule-converter"><img src="./assets/projects/sigma-converter.svg" width="49%" alt="Sigma Rule Converter project card" /></a><a href="https://github.com/abhiiibabariya-dev/ioc-scanner"><img src="./assets/projects/ioc-scanner.svg" width="49%" alt="IOC Scanner project card" /></a></p>
-<p><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/projects/phishing-analyzer.svg" width="49%" alt="Phishing Analyzer project card" /></a><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/projects/soc-toolkit.svg" width="49%" alt="SOC Toolkit project card" /></a></p>
-
 </div>
 
+<table>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/projects/cybernest.svg" width="100%" alt="CyberNest SIEM and SOAR case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/projects/blueshell.svg" width="100%" alt="BlueShell blue-team case study" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/sigma-rule-converter"><img src="./assets/projects/sigma-converter.svg" width="100%" alt="Sigma Rule Converter case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/ioc-scanner"><img src="./assets/projects/ioc-scanner.svg" width="100%" alt="IOC Scanner case study" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/projects/phishing-analyzer.svg" width="100%" alt="Phishing Analyzer case study" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/projects/soc-toolkit.svg" width="100%" alt="SOC Automation Toolkit case study" /></a></td></tr>
+</table>
+
 <br>
 
-<div align="center"><img src="./assets/security-stack.svg" width="100%" alt="Abhishek Babariya security capability map" /></div>
-
-<br>
-
-<table><tr><td width="58%" valign="top">
-
-## THE APPROACH
-
-Security work is a loop: collect the signal, understand the context, make a decision, automate the repeatable, and learn from the outcome.
-
-My focus is the engineering behind that loop—detection content, response workflows, investigation utilities, and platforms that are useful when the incident is real.
-
-</td><td width="42%" valign="top">
-
-## CORE SIGNALS
-
-`SIEM` · `SOAR` · `EDR`  
-`Threat Intelligence` · `IR`  
-`Detection Engineering` · `OSINT`  
-`Python` · `FastAPI` · `Docker`  
-`SPL` · `KQL` · `EQL` · `YARA-L`
-
-</td></tr></table>
+<div align="center"><img src="./assets/security-stack.svg" width="100%" alt="Security capability map" /></div>
 
 <br>
 
@@ -62,8 +61,8 @@ My focus is the engineering behind that loop—detection content, response workf
 
 <div align="center">
 
-> **The night is quiet. The logs are not.**
+### BUILDING SYSTEMS FOR THE SIGNAL BENEATH THE NOISE.
 
-<a href="mailto:abhiiibabariya.dev@gmail.com">SEND A SIGNAL</a> · <a href="https://github.com/abhiiibabariya-dev?tab=repositories">VIEW ALL SYSTEMS</a>
+<a href="mailto:abhiiibabariya.dev@gmail.com">START A CONVERSATION</a>　·　<a href="https://github.com/abhiiibabariya-dev?tab=repositories">EXPLORE THE ARCHIVE</a>
 
 </div>
