@@ -1,17 +1,20 @@
-<div align="center"><img src="./assets/batman/gotham-command.gif" width="100%" alt="Animated Gotham command center for Abhishek Babariya" /></div>
+<div align="center"><img src="./assets/batman/gotham-command.gif" width="100%" alt="Animated Gotham command center" /></div>
 
 <br>
 
-<div align="center"><a href="https://github.com/abhiiibabariya-dev?tab=repositories"><img src="./assets/batman/project-carousel.gif" width="100%" alt="Animated Batman-style project archive carousel" /></a></div>
+<div align="center"><a href="https://github.com/abhiiibabariya-dev?tab=repositories"><img src="./assets/batman/project-carousel.gif" width="100%" alt="Animated Batman project archive" /></a></div>
 
 <br>
 
-<div align="center"><img src="./assets/batman/radar-console.gif" width="100%" alt="Animated Batcave radar and investigation console" /></div>
+<div align="center"><img src="./assets/batman/radar-console.gif" width="100%" alt="Animated Batcave investigation radar" /></div>
 
 <br>
 
-<div align="center"><a href="https://github.com/abhiiibabariya-dev/AllinOneForensics"><img src="./assets/animated/allinoneforensics.gif" width="49%" alt="Animated AllinOneForensics project" /></a><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/animated/cybernest.gif" width="49%" alt="Animated CyberNest project" /></a>
-<a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/animated/blueshell.gif" width="49%" alt="Animated BlueShell project" /></a><a href="https://github.com/abhiiibabariya-dev/independent-csirt-portal"><img src="./assets/animated/csirt-portal.gif" width="49%" alt="Animated CSIRT project" /></a></div>
+<table>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/AllinOneForensics"><img src="./assets/batman/projects/allinoneforensics.gif" width="100%" alt="Animated AllinOneForensics Batman case file" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/batman/projects/cybernest.gif" width="100%" alt="Animated CyberNest Batman case file" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/batman/projects/blueshell.gif" width="100%" alt="Animated BlueShell Batman case file" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/independent-csirt-portal"><img src="./assets/batman/projects/csirt-portal.gif" width="100%" alt="Animated CSIRT Portal Batman case file" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/batman/projects/phishing.gif" width="100%" alt="Animated Phishing Analyzer Batman case file" /></a></td><td width="50%"><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/batman/projects/soc-toolkit.gif" width="100%" alt="Animated SOC Toolkit Batman case file" /></a></td></tr>
+</table>
 
 <br>
 
