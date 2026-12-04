@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Abhishek Babariya — Gotham SOC</title>
+  <desc id="desc">A cinematic black and gold security operations command center with a bat signal over a city skyline.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#05070d"/><stop offset="1" stop-color="#171321"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#f8d66d" stop-opacity=".42"/><stop offset="1" stop-color="#f8d66d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#f5c542" stop-opacity=".05"/><stop offset=".48" stop-color="#f5c542" stop-opacity=".33"/><stop offset="1" stop-color="#fff2ad" stop-opacity=".04"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#f5c542" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#sky)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <circle cx="915" cy="95" r="210" fill="url(#moon)"/>
+  <path d="M260 440 L775 120 L1100 440 Z" fill="url(#beam)" opacity=".8"/>
+  <g fill="#f5c542" opacity=".7" filter="url(#glow)"><circle cx="110" cy="88" r="2"/><circle cx="180" cy="150" r="2"/><circle cx="1040" cy="180" r="2"/><circle cx="690" cy="65" r="1.5"/></g>
+  <g fill="#080a10" stroke="#f5c542" stroke-opacity=".18">
+    <path d="M0 440V315h54v-55h42v90h42V220h58v80h40v-130h54v270Z"/>
+    <path d="M380 440V250h52v-80h38v52h42V130h64v90h48v-62h52v282Z"/>
+    <path d="M770 440V200h45v65h38v-120h62v92h48V190h76v250Z"/>
+    <path d="M1080 440V275h42v-78h78v243Z"/>
+  </g>
+  <g fill="#f5c542" opacity=".42"><path d="M78 345h12v18H78zm42-34h12v18h-12zm102-33h12v18h-12zm108 40h12v18h-12zm117-82h12v18h-12zm84 32h12v18h-12zm114 8h12v18h-12zm164-45h12v18h-12zm96 42h12v18h-12z"/></g>
+  <g transform="translate(85 82)"><rect width="310" height="116" rx="10" fill="#080a10" stroke="#f5c542" stroke-opacity=".5"/><text x="24" y="34" font-family="monospace" font-size="13" fill="#9b59b6">// GOTHAM WATCHTOWER</text><text x="24" y="72" font-family="sans-serif" font-weight="800" font-size="26" fill="#f5c542">ABHISHEK BABARIYA</text><text x="24" y="96" font-family="monospace" font-size="14" fill="#e8e8e8">SECURITY OPERATIONS ENGINEER</text></g>
+  <g transform="translate(720 290)" fill="#f5c542" filter="url(#glow)"><path d="M0 72 L45 53 L75 0 L108 38 L150 7 L175 53 L220 72 L175 91 L150 137 L108 108 L75 137 L45 91 Z" opacity=".95"/><path d="M44 69h132v9H44z" fill="#0b0d10" filter="none"/></g>
+  <rect x="44" y="452" width="1112" height="1" fill="#f5c542" opacity=".55"/><text x="54" y="485" font-family="monospace" font-size="15" fill="#f5c542">[ SIGNAL STATUS: ACTIVE ]</text><text x="1145" y="485" text-anchor="end" font-family="monospace" font-size="15" fill="#9b59b6">DETECT · RESPOND · AUTOMATE</text>
+</svg>
