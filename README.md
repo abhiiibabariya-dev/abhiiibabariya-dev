@@ -4,56 +4,53 @@
 
 <div align="center">
 
-# PROJECT ARCHIVE
+# ABHISHEK BABARIYA
 
-### A visual map of the systems, tools, and defensive workflows I build.
+### SECURITY OPERATIONS ENGINEER · BLUE TEAM BUILDER · AUTOMATION-DRIVEN DEFENDER
+
+I design practical systems that help security teams detect faster, investigate clearly, and respond with confidence.
 
 </div>
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/projects/cybernest.svg" width="100%" alt="CyberNest SIEM and SOAR platform" /></a></td>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/projects/blueshell.svg" width="100%" alt="BlueShell blue team library" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/sigma-rule-converter"><img src="./assets/projects/sigma-converter.svg" width="100%" alt="Sigma Rule Converter detection engineering tool" /></a></td>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/ioc-scanner"><img src="./assets/projects/ioc-scanner.svg" width="100%" alt="IOC Scanner threat intelligence tool" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/projects/phishing-analyzer.svg" width="100%" alt="Phishing Analyzer email investigation tool" /></a></td>
-<td width="50%"><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/projects/soc-toolkit.svg" width="100%" alt="SOC automation toolkit" /></a></td>
-</tr>
-</table>
+<br>
+
+<div align="center"><img src="./assets/current-missions.svg" width="100%" alt="Current workboard showing CyberNest, BlueShell, and cloud security research tracks" /></div>
 
 <br>
 
-<div align="center"><img src="./assets/security-stack.svg" width="100%" alt="Visual map of Abhishek Babariya security capabilities" /></div>
+<div align="center">
+
+## SELECTED SYSTEMS
+
+<p><a href="https://github.com/abhiiibabariya-dev/CyberNest"><img src="./assets/projects/cybernest.svg" width="49%" alt="CyberNest project card" /></a><a href="https://github.com/abhiiibabariya-dev/threat-intelligence-blueteam"><img src="./assets/projects/blueshell.svg" width="49%" alt="BlueShell project card" /></a></p>
+<p><a href="https://github.com/abhiiibabariya-dev/sigma-rule-converter"><img src="./assets/projects/sigma-converter.svg" width="49%" alt="Sigma Rule Converter project card" /></a><a href="https://github.com/abhiiibabariya-dev/ioc-scanner"><img src="./assets/projects/ioc-scanner.svg" width="49%" alt="IOC Scanner project card" /></a></p>
+<p><a href="https://github.com/abhiiibabariya-dev/phishing-analyzer"><img src="./assets/projects/phishing-analyzer.svg" width="49%" alt="Phishing Analyzer project card" /></a><a href="https://github.com/abhiiibabariya-dev/soc-automation-toolkit"><img src="./assets/projects/soc-toolkit.svg" width="49%" alt="SOC Toolkit project card" /></a></p>
+
+</div>
 
 <br>
 
-## CURRENTLY ON WATCH
+<div align="center"><img src="./assets/security-stack.svg" width="100%" alt="Abhishek Babariya security capability map" /></div>
 
-<table><tr><td width="60%" valign="top">
+<br>
 
-### Building the next signal
+<table><tr><td width="58%" valign="top">
 
-I am developing **CyberNest**, a unified SIEM + SOAR platform focused on ingestion, detection, triage, response playbooks, case management, dashboards, and MITRE ATT&CK mapping.
+## THE APPROACH
 
-I am expanding **BlueShell** and sharpening cloud security, malware analysis, reverse engineering, and incident response engineering.
+Security work is a loop: collect the signal, understand the context, make a decision, automate the repeatable, and learn from the outcome.
 
-</td><td width="40%" valign="top">
+My focus is the engineering behind that loop—detection content, response workflows, investigation utilities, and platforms that are useful when the incident is real.
 
-### Operating loop
+</td><td width="42%" valign="top">
 
-```text
-COLLECT  →  DETECT
-    ↓         ↓
-ENRICH   ←  RESPOND
-    ↓
-LEARN  →  AUTOMATE
-```
+## CORE SIGNALS
 
-**Mission:** make defenders faster when the signal turns red.
+`SIEM` · `SOAR` · `EDR`  
+`Threat Intelligence` · `IR`  
+`Detection Engineering` · `OSINT`  
+`Python` · `FastAPI` · `Docker`  
+`SPL` · `KQL` · `EQL` · `YARA-L`
 
 </td></tr></table>
 
@@ -63,4 +60,10 @@ LEARN  →  AUTOMATE
 
 <br>
 
-<div align="center">**The night is quiet. The logs are not.**<br><br><a href="mailto:abhiiibabariya.dev@gmail.com">SEND A SIGNAL</a> · <a href="https://github.com/abhiiibabariya-dev?tab=repositories">VIEW ALL OPERATIONS</a></div>
+<div align="center">
+
+> **The night is quiet. The logs are not.**
+
+<a href="mailto:abhiiibabariya.dev@gmail.com">SEND A SIGNAL</a> · <a href="https://github.com/abhiiibabariya-dev?tab=repositories">VIEW ALL SYSTEMS</a>
+
+</div>
